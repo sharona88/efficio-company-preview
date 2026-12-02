@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="הכשרת AI">
+  <rect width="64" height="64" rx="14" fill="#121417"/>
+  <rect x="14" y="16" width="36" height="22" rx="3" fill="#fff"/>
+  <path d="M24 38v6M40 38v6M20 44h24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M20 24h16M20 30h10" fill="none" stroke="#2A4FD6" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="42" cy="26" r="4" fill="#2A4FD6"/>
+</svg>

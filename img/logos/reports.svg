@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="דוחות הנהלה">
+  <rect width="64" height="64" rx="14" fill="#121417"/>
+  <rect x="14" y="14" width="36" height="36" rx="3" fill="#fff"/>
+  <path d="M22 40v-8M29 40V24M36 40V28M43 40V22" fill="none" stroke="#2A4FD6" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="חוזים">
+  <rect width="64" height="64" rx="14" fill="#121417"/>
+  <rect x="16" y="12" width="32" height="40" rx="3" fill="#fff"/>
+  <path d="M22 24h20M22 31h16M22 38h12" fill="none" stroke="#2A4FD6" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M34 44c4 0 8-2.2 10-5" fill="none" stroke="#2A4FD6" stroke-width="2" stroke-linecap="round"/>
+</svg>

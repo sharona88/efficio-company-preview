@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="תיאום פגישות">
+  <rect width="64" height="64" rx="14" fill="#121417"/>
+  <rect x="15" y="18" width="34" height="32" rx="3" fill="#fff"/>
+  <path d="M15 26h34" stroke="#2A4FD6" stroke-width="3"/>
+  <path d="M23 18v8M41 18v8" fill="none" stroke="#121417" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="22" y="32" width="7" height="7" rx="1.5" fill="#2A4FD6"/>
+  <rect x="32" y="32" width="7" height="7" rx="1.5" fill="#d6dbe6"/>
+  <rect x="22" y="41" width="7" height="7" rx="1.5" fill="#d6dbe6"/>
+</svg>

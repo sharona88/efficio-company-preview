@@ -1,0 +1,42 @@
+# Efficio
+
+> Efficio היא חברת תוכנה ובינה מלאכותית. צוות אנשי מקצוע בונה ומטמיע תוכנה מותאמת, סוכני בינה מלאכותית ואוטומציות מורכבות, ומעביר הדרכות וסדנאות AI לעסקים ולארגונים. השירות מיועד לחברות, לעסקים, לארגונים, לעמותות ולרשויות בישראל.
+> Efficio is a software and applied-AI company. A professional team builds and deploys custom software, AI agents and complex automations, and delivers practical AI workshops and training for businesses and organizations in Israel. Workshops can be booked as a standalone program, or alongside a system deployment.
+
+## מי זו Efficio
+- Efficio היא חברת תוכנה ובינה מלאכותית יישומית.
+- צוות אנשי מקצוע אחראי על אפיון, פיתוח, הטמעה, הדרכה וליווי, עם אחריות על המסירה, אבטחה וממשל מידע, ותמיכה לאורך זמן.
+- אפשר לפרוס מערכות בענן פרטי או בשרתי הארגון, לפי מדיניות האבטחה של הלקוח.
+- EN: Efficio is an applied software and AI company that designs, builds and implements systems, and also offers standalone AI training.
+
+## השירותים שלנו
+- אסטרטגיה ואפיון טכנולוגי: מיפוי מדויק של תהליכי הליבה בארגון ובחירת מנועי הצמיחה הראשונים לאוטומציה. אנחנו מגדירים ארכיטקטורה טכנולוגית שמייצרת אימפקט מיידי וממקסמת את תפוקת הצוות.
+- הנדסת מערכות וסוכני AI: פיתוח סוכנים חכמים המוטמעים עמוק בתוך ה-DNA התפעולי של הארגון. הסוכנים מבינים הקשר, מקבלים החלטות בזמן אמת ומנתבים תהליכים באופן עצמאי – משלב הקליטה ועד להשלמת המשימה.
+- פיתוח מוצרים דיגיטליים מבוססי AI: אפיון, עיצוב ופיתוח של אתרים, אפליקציות ומערכות Web מתקדמות עם חוויית משתמש (UX) חכמה ומוקפדת. מתחת לפני השטח פועל מנוע שמנהל תוכן, מתאים חוויה אישית לכל משתמש ומריץ תהליכים עסקיים ברקע.
+- מנוע ידע ארגוני חכם: הפיכת מאגרי המידע של החברה לנכס זמין ונגיש בלחיצת כפתור. העובדים שואלים שאלה בשפה טבעית ומקבלים תשובה מדויקת ומבוססת מתוך נהלים, חוזים ופרוטוקולים – כולל הפניה ישירה למסמך המקור.
+- אינטגרציה וארכיטקטורת נתונים: חיבור חלק בין כל מערכות הארגון – מטפסי קצה, דרך מערכות CRM ועד לתפעול השוטף. המידע זורם בצורה אחידה ומאובטחת בין הממשקים ומניע את השלב הבא בתהליך באופן אוטומטי.
+- הטמעה ואופטימיזציה של monday.com: בניית סביבת עבודה מרכזית לניהול פרויקטים, תעדוף משימות ושליטה מלאה בלוחות זמנים ובעומסים – מלווה בהטמעה ארגונית וליווי שוטף שמבטיחים אימוץ מלא של המערכת.
+- הכשרות AI להנהלות ולצוותים: הטמעת מתודולוגיות עבודה מתקדמות מבוססות בינה מלאכותית, המותאמות ישירות למשימות היומיומיות של הארגון. זמין כסדנאות ממוקדות או כחלק בלתי נפרד מהשקת מערכת חדשה.
+- חנות המוצרים (כל המוצרים זמינים לרכישה, 10 מוצרים): 1. סוכן שירות ומכירות, 2. קליטה ותיאום פגישות, 3. Efficio Digital לניהול דיגיטל ומיתוג לעסקים, 4. מערכת תוכן וחדשות אוטונומית עם כתב AI מובנה, 5. הכשרת AI מעשית, 6. BidUp לאיתור וניתוח מכרזים (https://efficio.solutions), 7. חוזים (https://contracts.efficio.online), 8. תיבת פניות מאוחדת, 9. אוטומציה פיננסית, 10. ניהול עבודה ודוחות.
+- EN: technology strategy and scoping; AI agents and systems engineering; AI-based digital products (websites, apps, web systems); organizational knowledge engine; integrations and data architecture; monday.com implementation and optimization; AI training for management and teams; and a product store where all products are available for purchase.
+
+## למי השירות מתאים
+- חברות ועסקים פרטיים.
+- ארגונים ועמותות.
+- רשויות מקומיות וגופים ציבוריים בישראל.
+- EN: private companies and businesses, organizations and nonprofits, and municipalities or public bodies in Israel.
+
+## יצירת קשר
+- אימייל: support@efficio.online
+- טלפון וואטסאפ: 052-805-1763 (+972-52-805-1763)
+- וואטסאפ: https://wa.me/972528051763
+- כתובת: בלוך 6, תל אביב
+- ע.מ.: 301588844
+
+## עמודי האתר
+- [דף הבית](https://company.efficio.online/): השירותים שלנו, חנות המוצרים ויצירת קשר
+- [חנות המוצרים](https://company.efficio.online/store.html): כל המוצרים זמינים לרכישה
+- [סוכן AI לשירות ומכירות](https://company.efficio.online/products/ai-agent.html): דף מוצר ותצוגה מקדימה אינטראקטיבית לסוכן שירות ומכירות באתר ובוואטסאפ. זמין לרכישה
+- [מערכת קביעת פגישות](https://company.efficio.online/products/booking.html): דף מוצר ותצוגה מקדימה לקביעת פגישות וקליטת פניות אוטומטית. זמין לרכישה
+- [לתיאום פגישה](https://company.efficio.online/#contact): יצירת קשר בטופס או בוואטסאפ
+- [Sitemap](https://company.efficio.online/sitemap.xml)
